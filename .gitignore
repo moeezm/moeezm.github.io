@@ -1,3 +1,4 @@
 *.swp
 build/
 *Zone.Identifier
+.DS_Store
